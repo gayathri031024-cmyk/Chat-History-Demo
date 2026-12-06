@@ -144,12 +144,19 @@ class NewMessage(BaseModel):
 
 
 app = FastAPI(title="Chat history demo")
+@app.get("/")
+def root():
+    return {
+        "status": "online",
+        "message": "Chat History API is running"
+    }
 ALLOWED_ORIGINS = [
     o.strip() for o in os.environ.get("ALLOWED_ORIGINS", "http://localhost:5173").split(",") if o.strip()
 ]
 app.add_middleware(
     CORSMiddleware,
     allow_origins=ALLOWED_ORIGINS,
+    allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
