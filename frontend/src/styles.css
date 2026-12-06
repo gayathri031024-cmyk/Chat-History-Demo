@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f6f3ee; color: #222; }
+main.card { max-width: 380px; margin: 10vh auto; padding: 24px; background: #fff; border-radius: 12px; display: grid; gap: 12px; }
+main.layout { display: grid; grid-template-columns: 280px 1fr; min-height: 100vh; }
+aside { padding: 16px; background: #fff; border-right: 1px solid #e5e0d8; display: grid; gap: 10px; align-content: start; }
+ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.chat { padding: 16px; display: grid; gap: 10px; align-content: start; }
+.messages { display: grid; gap: 8px; }
+.bubble { margin: 0; padding: 8px 12px; background: #fff; border-radius: 10px; max-width: 70ch; }
+.bubble.user { background: #e8f0e4; justify-self: end; }
+.row { display: flex; gap: 8px; align-items: center; }
+.spread { justify-content: space-between; }
+input { flex: 1; padding: 8px 10px; border: 1px solid #cfc8bd; border-radius: 8px; width: 100%; }
+label { display: grid; gap: 4px; font-size: 14px; }
+button { padding: 8px 12px; border: 0; border-radius: 8px; background: #8a4b2a; color: #fff; cursor: pointer; }
+button.secondary { background: #e5e0d8; color: #222; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+button.item { width: 100%; text-align: left; background: transparent; color: #222; }
+button.item.active { background: #efe7da; }
+.muted { color: #6b6459; font-size: 14px; margin: 0; }
+.error { color: #a02020; margin: 0; font-size: 14px; }
+.error-box { background: #fbeaea; border-radius: 8px; padding: 10px; display: grid; gap: 8px; }
+.error-box p { margin: 0; color: #a02020; }
+@media (max-width: 700px) { main.layout { grid-template-columns: 1fr; } aside { border-right: 0; border-bottom: 1px solid #e5e0d8; } }
