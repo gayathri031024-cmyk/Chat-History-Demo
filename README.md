@@ -10,7 +10,7 @@ Without a `GROQ_API_KEY` the assistant reply is a placeholder. With a key set, r
 - Every conversation belongs to one user. Another user's conversation id returns 404.
 - The History list shows loading, empty, error (with Try again) and expired-session states.
 
-## Real AI replies (optional)
+## Real AI replies 
 Create a free key at console.groq.com and set it before starting the backend.
 PowerShell:  `$env:GROQ_API_KEY="your-key"`  then  `uvicorn app:app --reload`
 Never commit the key. If the model call fails, the user sees an error and nothing is saved.
@@ -35,7 +35,7 @@ Frontend:
 
 Set JWT_SECRET for anything beyond local use.
 
-## Deploy (optional)
+## Deploy 
 Backend (for example Render, Python web service, root directory `backend`):
 - Build command: `pip install -r requirements.txt`
 - Start command: `uvicorn app:app --host 0.0.0.0 --port $PORT`
