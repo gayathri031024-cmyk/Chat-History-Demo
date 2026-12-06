@@ -6,7 +6,7 @@ aside { padding: 16px; background: #fff; border-right: 1px solid #e5e0d8; displa
 ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 .chat { padding: 16px; display: grid; gap: 10px; align-content: start; }
 .messages { display: grid; gap: 8px; }
-.bubble { margin: 0; padding: 8px 12px; background: #fff; border-radius: 10px; max-width: 70ch; }
+.bubble { margin: 0; padding: 8px 12px; background: #fff; border-radius: 10px; max-width: 70ch; white-space: pre-wrap; }
 .bubble.user { background: #e8f0e4; justify-self: end; }
 .row { display: flex; gap: 8px; align-items: center; }
 .spread { justify-content: space-between; }

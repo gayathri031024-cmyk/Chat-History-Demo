@@ -12,7 +12,7 @@ from fastapi import HTTPException
 
 log = logging.getLogger("llm")
 URL = "https://api.groq.com/openai/v1/chat/completions"
-SYSTEM_PROMPT = "You are a helpful assistant in a demo app. Answer clearly and briefly."
+SYSTEM_PROMPT = "You are a helpful assistant in a demo app. Answer clearly and briefly. Reply in plain text without Markdown."
 
 
 def generate_reply(messages: list[dict]) -> str:
