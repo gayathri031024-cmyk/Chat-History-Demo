@@ -1,20 +1,27 @@
 # Chat history demo
 
-A small standalone project that shows one idea: per-user chat history with clear
-loading, empty and error states. It is a practice project and **not KAAL AI code**.
-Without a `GROQ_API_KEY` the assistant reply is a placeholder. With a key set, replies come from a Groq-hosted model.
-
+A small standalone project that shows per-user chat history with clear loading,
+empty and error states. Replies come from a Groq-hosted model when a
+GROQ_API_KEY is set. It is a practice project and not KAAL AI code.
 ## What it does
 - Register and sign in (JWT, passwords hashed with PBKDF2).
 - Create conversations, send messages, reopen old chats, delete chats.
 - Every conversation belongs to one user. Another user's conversation id returns 404.
 - The History list shows loading, empty, error (with Try again) and expired-session states.
 
-## Real AI replies 
-Create a free key at console.groq.com and set it before starting the backend.
-PowerShell:  `$env:GROQ_API_KEY="your-key"`  then  `uvicorn app:app --reload`
-Never commit the key. If the model call fails, the user sees an error and nothing is saved.
-Set `GROQ_MODEL` if the default model name is retired.
+## AI replies (Groq)
+1. Create a free API key at console.groq.com.
+2. Set it in the terminal where you start the backend (PowerShell):
+
+       $env:GROQ_API_KEY="your-key"
+       uvicorn app:app --reload
+
+3. Ask a question in the chat. The default model is `openai/gpt-oss-20b`, and you
+   can change it with the `GROQ_MODEL` environment variable.
+
+Never commit your key. If the model call fails, the user sees an error and
+nothing is saved. Without a key the app still runs and returns a simple
+placeholder reply, which is useful for testing.
 
 ## Run it
 Backend (Python 3.11+):
